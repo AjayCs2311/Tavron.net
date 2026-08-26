@@ -770,18 +770,6 @@
 .tv-quickrow span, .tv-quickrow a { display: block; color: rgba(214,230,241,.78); font-size: .87rem; line-height: 1.6; }
 .tv-quickrow a:hover { color: #6fdcf0; }
 
-/* office / factory address cards */
-.tv-addr { display: flex; gap: 16px; }
-.tv-addr__icon {
-  flex: 0 0 auto; width: 46px; height: 46px; border-radius: 12px;
-  display: grid; place-items: center;
-  background: var(--accent-050); border: 1px solid rgba(10,162,190,.2);
-  color: var(--accent-600); font-size: 20px;
-}
-.tv-addr h3 { font-size: 1.02rem; margin-bottom: 8px; }
-.tv-addr p { font-size: .92rem; margin-bottom: 6px; }
-.tv-addr a { font-weight: 650; }
-
 /* contact form card */
 .tv-formcard {
   background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg);
