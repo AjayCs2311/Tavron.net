@@ -130,41 +130,71 @@
           <p>Fill in the form and one of our engineers will get back to you with next steps.</p>
         </div>
 
-        <div class="tv-formcard tv-reveal" style="max-width:640px;margin-inline:auto">
-          <form action="" method="post" class="php-email-form">
-            <div class="form-row" style="display:flex;gap:18px;flex-wrap:wrap">
-              <div class="form-group" style="flex:1 1 240px">
-                <label for="name">Your name</label>
-                <input type="text" name="name" id="name" placeholder="Your name" data-rule="minlen:4"
-                  data-msg="Please enter at least 4 chars">
+        <div class="tv-split" style="align-items:flex-start">
+
+          <div class="tv-formcard tv-reveal">
+            <form action="" method="post" class="php-email-form">
+              <div class="form-row" style="display:flex;gap:18px;flex-wrap:wrap">
+                <div class="form-group" style="flex:1 1 240px">
+                  <label for="name">Your name</label>
+                  <input type="text" name="name" id="name" placeholder="Your name" data-rule="minlen:4"
+                    data-msg="Please enter at least 4 chars">
+                  <div class="validate"></div>
+                </div>
+                <div class="form-group" style="flex:1 1 240px">
+                  <label for="email">Your email</label>
+                  <input type="email" name="email" id="email" placeholder="you@company.com" data-rule="email"
+                    data-msg="Please enter a valid email">
+                  <div class="validate"></div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" name="subject" id="subject" placeholder="e.g. Bulk milk cooler enquiry"
+                  data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject">
                 <div class="validate"></div>
               </div>
-              <div class="form-group" style="flex:1 1 240px">
-                <label for="email">Your email</label>
-                <input type="email" name="email" id="email" placeholder="you@company.com" data-rule="email"
-                  data-msg="Please enter a valid email">
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="5" data-rule="required"
+                  data-msg="Please write something for us" placeholder="Capacity, product and site details"></textarea>
                 <div class="validate"></div>
               </div>
-            </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" name="subject" id="subject" placeholder="e.g. Bulk milk cooler enquiry"
-                data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject">
-              <div class="validate"></div>
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea name="message" id="message" rows="5" data-rule="required"
-                data-msg="Please write something for us" placeholder="Capacity, product and site details"></textarea>
-              <div class="validate"></div>
-            </div>
-            <div class="mb-3">
-              <div class="loading">Loading</div>
-              <div class="error-message"></div>
-              <div class="sent-message">Your message has been sent. Thank you!</div>
-            </div>
-            <button type="submit" class="tv-btn tv-btn--primary">Send message <i class="ri-send-plane-2-line"></i></button>
-          </form>
+              <div class="mb-3">
+                <div class="loading">Loading</div>
+                <div class="error-message"></div>
+                <div class="sent-message">Your message has been sent. Thank you!</div>
+              </div>
+              <button type="submit" class="tv-btn tv-btn--primary">Send message <i class="ri-send-plane-2-line"></i></button>
+            </form>
+          </div>
+
+          <div class="tv-reveal" data-d="1" style="display:grid;gap:22px">
+            <article class="tv-card">
+              <div class="tv-addr">
+                <span class="tv-addr__icon"><i class="ri-building-2-line"></i></span>
+                <div>
+                  <h3>Office</h3>
+                  <p>AF-1, Aiswaryam No. 25-A, Redhills Road, Kolathur, Near Kolathur Indian Bank, Chennai – 600 099</p>
+                  <p>Phone: <a href="tel:+914442866905">+91 44 4286 6905</a> &middot; <a href="tel:+914425567211">+91 44 2556 7211</a> &middot; <a href="tel:+919176610713">+91 91766 10713</a> <a href="https://wa.me/919176610713" target="_blank" rel="noopener" class="tv-wa" aria-label="Chat on WhatsApp"><i class="ri-whatsapp-line"></i></a></p>
+                  <p>Email: <a href="mailto:sales@tavron.net">sales@tavron.net</a></p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tv-card">
+              <div class="tv-addr">
+                <span class="tv-addr__icon"><i class="ri-building-3-line"></i></span>
+                <div>
+                  <h3>Factory</h3>
+                  <p>38-42, Arulmurugan Nagar, Vichoor Post, Near Infant Jesus Church, Manali New Town, Chennai – 600 103</p>
+                  <p>Phone: <a href="tel:+919177610727">+91 91776 10727</a> <a href="https://wa.me/919177610727" target="_blank" rel="noopener" class="tv-wa" aria-label="Chat on WhatsApp"><i class="ri-whatsapp-line"></i></a></p>
+                  <p>Email: <a href="mailto:factory@tavron.net">factory@tavron.net</a></p>
+                </div>
+              </div>
+            </article>
+          </div>
+
         </div>
       </div>
     </section><!-- End Contact form + addresses -->
